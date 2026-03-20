@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>小常待办事项</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 小常待办事项</h1>
+
+    <!-- 添加任务区域 -->
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="输入任务内容..." />
+      <button id="addBtn">添加</button>
+    </div>
+
+    <!-- 任务列表 -->
+    <ul id="taskList"></ul>
+
+    <!-- 统计信息 -->
+    <div class="stats">
+      共 <span id="total">0</span> 项 | 已完成 <span id="completed">0</span> 项
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
